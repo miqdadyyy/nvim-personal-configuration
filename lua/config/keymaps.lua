@@ -14,3 +14,5 @@ end)
 vim.keymap.set("n", "<C-Left>", "<C-w>h")
 vim.keymap.set("n", "<C-Right>", "<C-w>l")
 vim.keymap.set("n", "<C-Enter>", "gd")
+
+vim.keymap.set("n", "<A-Enter>", vim.lsp.buf.code_action)
